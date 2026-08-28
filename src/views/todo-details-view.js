@@ -20,7 +20,7 @@ class TodoDetailsView {
         this.detailsContainer.hidden = false;
         this.noTaskSelectedInfo.hidden = true;
         this.controller = new AbortController();
-        let { signal } = this.controller;
+        const { signal } = this.controller;
         this.dueDate.value = todo.dueDate;
 
         this.dueDate.addEventListener("change", e => {

@@ -48,7 +48,7 @@ class TodoApp {
 
     #initProjects() {
         let projects = [];
-        let projectsJson = this.storage.getProjects();
+        const projectsJson = this.storage.getProjects();
         if (projectsJson != null) {
             try {
                 projects = JSON.parse(projectsJson);

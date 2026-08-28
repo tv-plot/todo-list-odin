@@ -15,7 +15,7 @@ class TodoView {
         const dueDateView = this.#createDueDate();
         const deleteControl = this.#createDeleteControl(onDeleteCallback);
 
-        todoViewLeft.appendChild(completedCheckbox)
+        todoViewLeft.appendChild(completedCheckbox);
         todoViewLeft.appendChild(this.titleView);
         this.todoView.appendChild(todoViewLeft);
         this.todoView.appendChild(dueDateView);
