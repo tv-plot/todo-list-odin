@@ -1,11 +1,11 @@
 class TodoStorage {
-    getProjects() {
-        return localStorage.getItem("todo-storage");
-    }
+  getProjects() {
+    return localStorage.getItem("todo-storage");
+  }
 
-    saveProjects(projectsJson) {
-        localStorage.setItem("todo-storage", projectsJson);
-    }
+  saveProjects(projectsJson) {
+    localStorage.setItem("todo-storage", projectsJson);
+  }
 }
 
 export default TodoStorage;

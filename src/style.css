@@ -1,333 +1,332 @@
 @font-face {
-    font-family: 'My-Roboto';
-    src: url(./assets/roboto-mono-v31-latin-regular.woff2) format('woff2');
+  font-family: "My-Roboto";
+  src: url(./assets/roboto-mono-v31-latin-regular.woff2) format("woff2");
 }
 
 :root {
-    --panel-border: 1px solid #d9dee7;
+  --panel-border: 1px solid #d9dee7;
 }
 
 body {
-    font-family: 'My-Roboto';
-    color: #1f2937;
+  font-family: "My-Roboto";
+  color: #1f2937;
 }
 
 h1 {
-    font-size: 24px;
-    color: #1f2937;
-    padding-bottom: 24px;
+  font-size: 24px;
+  color: #1f2937;
+  padding-bottom: 24px;
 }
 
 h3 {
-    font-size: 13px;
-    color: #6b7280;
-    padding-top: 20px;
+  font-size: 13px;
+  color: #6b7280;
+  padding-top: 20px;
 }
 
 button {
-    font-size: 0.8em;
+  font-size: 0.8em;
 }
 
 button:hover {
-    cursor: pointer;
+  cursor: pointer;
 }
 
 input {
-    height: 25px;
-    font-size: 0.8em;
+  height: 25px;
+  font-size: 0.8em;
 }
 
-input[type=checkbox] {
-    transform: scale(1.5);
+input[type="checkbox"] {
+  transform: scale(1.5);
 }
 
-input[type=checkbox]:hover {
-    cursor: pointer;
+input[type="checkbox"]:hover {
+  cursor: pointer;
 }
 
 .content {
-    display: flex;
-    flex-direction: row;
-    height: 100vh;
+  display: flex;
+  flex-direction: row;
+  height: 100vh;
 }
 
 .content > * {
-    display: flex;
-    flex-direction: column;
+  display: flex;
+  flex-direction: column;
 }
 
 .projects-panel {
-    width: 20vw;
-    border-left: var(--panel-border);
-    border-right: var(--panel-border);
-    padding: 0 10px 0 10px;
-    background-color: #e9edf2;
+  width: 20vw;
+  border-left: var(--panel-border);
+  border-right: var(--panel-border);
+  padding: 0 10px 0 10px;
+  background-color: #e9edf2;
 }
 
 .project-list > li.project-active {
-    background-color: #ccdffc;
-    border-left: 4px solid #2563eb
+  background-color: #ccdffc;
+  border-left: 4px solid #2563eb;
 }
 
 .project-list > li,
 .todo-view {
-    min-height: 45px;
-    box-sizing: border-box;
+  min-height: 45px;
+  box-sizing: border-box;
 }
 
 .project-list > li {
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 }
 
 .project-list > li,
 .todo-view-title {
-    font-size: 15px;
-    line-height: 25px;
+  font-size: 15px;
+  line-height: 25px;
 }
 
 .project-list,
 #todo-list,
 #completed-todo-list {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .todo-list-panel {
-    width: 45vw;
-    border-right: var(--panel-border);
-    padding: 0 10px 0 10px;
-    background-color: #ffffff;
+  width: 45vw;
+  border-right: var(--panel-border);
+  padding: 0 10px 0 10px;
+  background-color: #ffffff;
 }
 
 .todo-details-panel {
-    width: 35vw;
-    border-right: var(--panel-border);
-    padding: 0 10px 0 10px;
-    background-color: #f7f9fc;
+  width: 35vw;
+  border-right: var(--panel-border);
+  padding: 0 10px 0 10px;
+  background-color: #f7f9fc;
 }
 
 ul {
-    padding: 0;
-    list-style: none;
+  padding: 0;
+  list-style: none;
 }
 
 .panel-content li {
-    padding: 10px;
+  padding: 10px;
 }
 
 .panel-content li:hover {
-    cursor: pointer;
-    border-radius: 2px;
+  cursor: pointer;
+  border-radius: 2px;
 }
 
 #todos-container {
-    margin-top: 50px;
+  margin-top: 50px;
 }
 
 #todo-lists[hidden] {
-    display: none;
+  display: none;
 }
 
 input[type="date"] {
-    width: 100px;
+  width: 100px;
 }
 
 .todo-input {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
 }
 
 .todo-priority-selection {
-    display: flex;
-    gap: 5px;
+  display: flex;
+  gap: 5px;
 }
 
 .todo-priority-input {
-    display: flex;
-    flex-direction: row;
-    align-items: baseline;
-    gap: 5px;
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 5px;
 }
 
 .todo-priority-input label {
-    padding-top: 5px;
+  padding-top: 5px;
 }
 
 .todo-view {
-    display: flex;
-    justify-content: flex-start;
-    border-radius: 5px;
-    padding: 10px 10px;
+  display: flex;
+  justify-content: flex-start;
+  border-radius: 5px;
+  padding: 10px 10px;
 }
 
 .todo-view.todo-active {
-    background-color: #e8f1ff;
+  background-color: #e8f1ff;
 }
 
-.todo-view:hover, .project-list li:hover {
-    cursor: pointer;
-    background-color: lightgray;
+.todo-view:hover,
+.project-list li:hover {
+  cursor: pointer;
+  background-color: lightgray;
 }
 
 .todo-view > div {
-    display: flex;
-    align-items: center;
+  display: flex;
+  align-items: center;
 }
 
 .add-todo {
-    width: 95%;
+  width: 95%;
 }
 
 #add-todo-btn {
-    width: 100px;
-    height: 25px;
-    padding: 0 12px;
-    font-size: 0.8em;
-    color: #ffffff;
-    background-color: #374151;
-    border: 1px solid #374151;
-    border-radius: 4px;
+  width: 100px;
+  height: 25px;
+  padding: 0 12px;
+  font-size: 0.8em;
+  color: #ffffff;
+  background-color: #374151;
+  border: 1px solid #374151;
+  border-radius: 4px;
 }
 
 #add-todo-btn:hover {
-    background-color: #1f2937;
+  background-color: #1f2937;
 }
 
 #add-todo-btn:focus-visible {
-    outline: 2px solid #6b7280;
-    outline-offset: 2px;
+  outline: 2px solid #6b7280;
+  outline-offset: 2px;
 }
 
 #add-todo-btn:active {
-    background-color: #111827;
+  background-color: #111827;
 }
 
 .todo-input .lane-2 {
-    display: flex;
-    gap: 15px;
+  display: flex;
+  gap: 15px;
 }
 
 .todo-input .lane-2 > div {
-    display: flex;
-    align-items: baseline;
+  display: flex;
+  align-items: baseline;
 }
 
 #no-tasks-info[hidden] {
-    display: none;
+  display: none;
 }
 
 #no-tasks-info {
-    margin-top: 50px;
+  margin-top: 50px;
 }
 
 .due-date {
-    width: 10ch;
+  width: 10ch;
 }
 
 .due-date-info {
-    font-size: 12px;
+  font-size: 12px;
 }
 
 .todo-view-left {
-    display: flex;
-    gap: 10px;
-    flex: 1;
+  display: flex;
+  gap: 10px;
+  flex: 1;
 }
 
 .todo-view-title {
-    color: #1f2937;
-    padding-left: 3px;
+  color: #1f2937;
+  padding-left: 3px;
 }
 
 .todo-view-title.prio-high {
-    border-left: 4px solid crimson;
+  border-left: 4px solid crimson;
 }
 
 .todo-view-title.prio-medium {
-    border-left: 4px solid gray;
+  border-left: 4px solid gray;
 }
 
 .todo-view-title.prio-low {
-    border-left: 4px solid lightblue;
+  border-left: 4px solid lightblue;
 }
 
 button.delete-todo {
-    border: none;
-    background: url('./assets/delete.svg') no-repeat;
-    width: 30px;
-    transition: transform 150ms ease;
+  border: none;
+  background: url("./assets/delete.svg") no-repeat;
+  width: 30px;
+  transition: transform 150ms ease;
 }
 
 button.delete-todo:hover {
-    transform: scale(1.1) rotate(4deg);
+  transform: scale(1.1) rotate(4deg);
 }
 
 #completed-todo-list > * {
-    text-decoration: line-through;
-    color: gray;
+  text-decoration: line-through;
+  color: gray;
 }
 
 select option {
-    font-size: 30px;
+  font-size: 30px;
 }
 
 .details-lane1 {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }
 
 #todo-details-container {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 #todo-details-container[hidden] {
-    display: none;
+  display: none;
 }
 
 #todo-details-container label {
-    color: #6b7280;
-    font-size: 14px;
-    line-height: 1.2;
-    letter-spacing: 0.04em;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
 }
 
 #detailsTitle {
-    border: 1px solid transparent;
-    background-color: transparent;
-    outline: none;
-    width: 100%;
-    font-size: 1.5em;
-    color: #1f2937;
+  border: 1px solid transparent;
+  background-color: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 1.5em;
+  color: #1f2937;
 }
 
 #detailsDescription {
-    border: 1px solid transparent;
-    background-color: transparent;
-    outline: none;
-    resize: none;
-    height: 300px;
-    color: #1f2937;
+  border: 1px solid transparent;
+  background-color: transparent;
+  outline: none;
+  resize: none;
+  height: 300px;
+  color: #1f2937;
 }
 
 .details-lane2,
 .details-lane3 {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .details-lane2 #detailsTitle:focus {
-    border-bottom: 1px solid #374151;
+  border-bottom: 1px solid #374151;
 }
 
-
-
 .details-lane3 #detailsDescription:focus {
-    border: 1px solid #374151;
+  border: 1px solid #374151;
 }

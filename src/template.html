@@ -1,99 +1,121 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Todo List</title>
-</head>
-<body>
+  </head>
+  <body>
     <div class="content">
-        <div class="projects-panel">
-            <div class="panel-header">
-                <h1>Projects</h1>
-            </div>
-            <div class="panel-content">
-                <input type="text" class="add-project" id="add-project-input" 
-                    placeholder="+ Add a project" aria-label="Add project">
-                
-                <ul class="project-list" id="project-list"></ul>
-            </div>
+      <div class="projects-panel">
+        <div class="panel-header">
+          <h1>Projects</h1>
         </div>
-        <div class="todo-list-panel">
-            <div class="panel-header">
-                <h1>Todos</h1>
-            </div>
-            <form class="todo-input" id="todo-input-form">
-                <div class="lane-1">
-                    <input type="text" class="add-todo" name="title" placeholder="+ Add a task" aria-label="Add task">
-                </div>
-                <div class="lane-2">
-                    <input type="date" class="due-date" 
-                        name="dueDate" aria-label="Enter due date">
-                
-                    <div class="todo-priority-selection">
-                        <div class="todo-priority-input">
-                            <label for="priority">Priority</label>
-                            <select id="priority" name="priority">
-                                <option value="high">High</option>
-                                <option value="medium" selected="true">Medium</option>
-                                <option value="low">Low</option>
-                            </select>
-                        </div>
+        <div class="panel-content">
+          <input
+            type="text"
+            class="add-project"
+            id="add-project-input"
+            placeholder="+ Add a project"
+            aria-label="Add project"
+          />
 
-                        <div class="add-todo-btn-container">
-                            <button type="submit" id="add-todo-btn">Add task</button>
-                        </div>
-                    </div>
-                </div>
-            </form>
-            <div id="no-tasks-info">No tasks yet</div>
-            <div id="todos-container">
-                <div id="todo-list">
-                </div>
-                <div>
-                    <h3>Completed</h3>
-                    <div id="completed-todo-list">
-                        
-                    </div>
-                </div>
-            </div>
+          <ul class="project-list" id="project-list"></ul>
         </div>
-        <div class="todo-details-panel">
-            <h1>Details</h1>
-            <div id="no-task-selected-info">Select a task to view its details</div>
-            <div id="todo-details-container">
-                <div class="details-lane1">
-                    <div class="due-date-details">
-                        <input id="dueDateDetails" 
-                            type="date" 
-                            class="due-date" 
-                            name="dueDate"
-                            aria-label="Change due date">
-                    </div>
-                    <div class="priority">
-                        <select id="priorityDetails" name="priorityDetails" aria-label="Change priority">
-                            <option value="high">High</option>
-                            <option value="medium">Medium</option>
-                            <option value="low">Low</option>
-                        </select>
-                    </div>
-                </div>
-                <div class="details-lane2">
-                    <label for="detailsTitle">Title</label>
-                    <input type="text" 
-                        id="detailsTitle"
-                        name="detailsTitle"
-                        aria-label="Change task title">
-                </div>
-                <div class="details-lane3">
-                    <label for="detailsDescription">Description</label>
-                    <textarea id="detailsDescription"
-                        name="detailsDescription"
-                        aria-label="Change task description">
-                    </textarea>
-                </div>
-            </div>
+      </div>
+      <div class="todo-list-panel">
+        <div class="panel-header">
+          <h1>Todos</h1>
         </div>
+        <form class="todo-input" id="todo-input-form">
+          <div class="lane-1">
+            <input
+              type="text"
+              class="add-todo"
+              name="title"
+              placeholder="+ Add a task"
+              aria-label="Add task"
+            />
+          </div>
+          <div class="lane-2">
+            <input
+              type="date"
+              class="due-date"
+              name="dueDate"
+              aria-label="Enter due date"
+            />
+
+            <div class="todo-priority-selection">
+              <div class="todo-priority-input">
+                <label for="priority">Priority</label>
+                <select id="priority" name="priority">
+                  <option value="high">High</option>
+                  <option value="medium" selected="true">Medium</option>
+                  <option value="low">Low</option>
+                </select>
+              </div>
+
+              <div class="add-todo-btn-container">
+                <button type="submit" id="add-todo-btn">Add task</button>
+              </div>
+            </div>
+          </div>
+        </form>
+        <div id="no-tasks-info">No tasks yet</div>
+        <div id="todos-container">
+          <div id="todo-list"></div>
+          <div>
+            <h3>Completed</h3>
+            <div id="completed-todo-list"></div>
+          </div>
+        </div>
+      </div>
+      <div class="todo-details-panel">
+        <h1>Details</h1>
+        <div id="no-task-selected-info">Select a task to view its details</div>
+        <div id="todo-details-container">
+          <div class="details-lane1">
+            <div class="due-date-details">
+              <input
+                id="dueDateDetails"
+                type="date"
+                class="due-date"
+                name="dueDate"
+                aria-label="Change due date"
+              />
+            </div>
+            <div class="priority">
+              <select
+                id="priorityDetails"
+                name="priorityDetails"
+                aria-label="Change priority"
+              >
+                <option value="high">High</option>
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+              </select>
+            </div>
+          </div>
+          <div class="details-lane2">
+            <label for="detailsTitle">Title</label>
+            <input
+              type="text"
+              id="detailsTitle"
+              name="detailsTitle"
+              aria-label="Change task title"
+            />
+          </div>
+          <div class="details-lane3">
+            <label for="detailsDescription">Description</label>
+            <textarea
+              id="detailsDescription"
+              name="detailsDescription"
+              aria-label="Change task description"
+            >
+            </textarea>
+          </div>
+        </div>
+      </div>
     </div>
-</body>
+  </body>
 </html>
