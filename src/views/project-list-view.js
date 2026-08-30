@@ -41,7 +41,7 @@ class ProjectListView {
 
   #addProjectView(projectModel, onSelectedCb) {
     const newListItem = new ProjectListItem(projectModel.id, projectModel.name);
-    newListItem.getView().addEventListener("click", (e) => {
+    newListItem.getView().addEventListener("click", () => {
       onSelectedCb(projectModel.id);
       this.#updateActiveProject();
     });

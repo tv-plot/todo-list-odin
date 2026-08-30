@@ -105,4 +105,4 @@ class TodoApp {
   }
 }
 
-const app = new TodoApp();
+new TodoApp();

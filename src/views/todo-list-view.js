@@ -80,7 +80,7 @@ class TodoListView {
       },
       onTodoDeletedCb,
     );
-    todoView.getView().addEventListener("click", (e) => {
+    todoView.getView().addEventListener("click", () => {
       this.selectedTodoId = todo.id;
       this.#updateActiveTodo();
       onTodoClickedCb(todo, (changes) => {
