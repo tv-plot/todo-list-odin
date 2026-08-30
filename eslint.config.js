@@ -2,7 +2,9 @@ import { defineConfig } from "eslint/config";
 
 export default defineConfig([
   {
-    ignores: [".config/", "dist/*"],
+    ignores: [".config/", "dist/"],
+  },
+  {
     languageOptions: {
       globals: {
         localStorage: "readonly",
